@@ -1,6 +1,6 @@
 ---
 Page Name: AI Will Take (Half) Your Job
-Published: true
+Published: false
 Published Date: 2023-05-02
 Author: Caleb Lewallen
 RobotsAllowed: true
@@ -58,7 +58,7 @@ I'm sure you've had that experience before, "Have you ever seen XYZ movie?" as y
 
 Close your eyes for a minute. I want you to create in image in your mind of "a train moving down a track". What did you see? Was it a cartoon or a realistic image? Was it from inside or outside the train? Was it day or night? What was the weather? What geographical region? What color was the train? Was it steam, diesel, or electric? Freight, passenger, or subway? Here's a couple of random examples from Google when searching for trains moving down a track.
 
-![](https://170.187.153.50/content/images/size/w1000/2023/05/image-1.png)
+![Trains moving down a track](/static/images/image-1.png)
 
 Your personal experiences shape that expectation, and unfortunately, for anyone seeking a specific output, the level of effort that goes into crafting the appropriate prompt is going to be frustrating. We're not very good at being verbose. While this can be learned, the average person isn't going to take the time to do it.
 
@@ -88,7 +88,7 @@ Just like the distribution and human factors that are going to keep AI from maki
 
 New innovations follow an S-Curve. There's a slow initial adoption while people figure out how to use it, before the space explodes and everyone starts to panic about how fast things are changing, before the performance ceiling is reached on the new innovation.
 
-![](https://170.187.153.50/content/images/2023/05/image-2.png)
+![Innovation S-Curve](/static/images/image-2.png)
 
 AI is going to be no different. While there's no way to know where that ceiling is, there is one and we're going to hit it at some point. There's only so much time and hardware to train models, and only so much publicly available data to train the models on.
 
@@ -106,7 +106,7 @@ This means that in order to expand the bubble of new, novel ideas, you need huma
 
 As humans, we often confuse the representation of something for the real thing. A map of NYC is not NYC. It's a shadow of the thing it's trying to represent, and requires interpretation in order to understand it. AI will always struggle with this problem. AI cannot experience reality the way you and I do, it only has the representation to go off of. This is one of the reasons why image generators are so bad at drawing hands, it doesn't *actually know what a hand is, just what a picture of a hand looks like*.
 
-![](https://170.187.153.50/content/images/size/w1000/2023/05/DALL-E-2023-05-01-16.21.17---a-realistic-image-of-two-shaking-hands-in-the-middle-of-the-frame.png)
+![Mismatched Shaking Hands](/static/images/0-7a7xossfavhbp9ro.png)
 
 At it's core, AI is just a probability model (if you listen closely, you can hear a herd of angry AI engineers, *"it's more than that!!!!"*). So when you ask it to generate a picture of shaking hands, the above does fit the bill. It's statistically close to a *picture* of two shaking hands, but it's oddly off putting to us because it's not close at all to reality. Because we've seen hands and held or shook one before, we know what that interaction should look and feel like – it's trivial for we humans to see that something is off about that. But AI will never quite be able to solve it.
 

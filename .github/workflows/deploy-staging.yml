@@ -1,0 +1,66 @@
+name: Deploy to Staging
+
+on:
+  push:
+    branches:
+      - main # Or whatever your staging branch is, e.g., 'staging'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.22' # Use your project's Go version
+
+      - name: Build the application
+        run: |
+          GOOS=linux GOARCH=amd64 go build -o go-mk-blog main.go
+
+      - name: Deploy to Staging Server
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.STAGING_HOST }}
+          username: ${{ secrets.STAGING_USERNAME }}
+          key: ${{ secrets.STAGING_SSH_KEY }}
+          port: ${{ secrets.STAGING_PORT }} # Usually 22
+          script: |
+            # Create directory if it doesn't exist
+            mkdir -p /opt/go-mk-blog-staging
+            
+            # Navigate to the directory and spin down the container
+            cd /opt/go-mk-blog-staging
+            if [ -f "docker-compose.yml" ]; then
+              docker compose down || true
+            fi
+
+      - name: Copy files to server
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.STAGING_HOST }}
+          username: ${{ secrets.STAGING_USERNAME }}
+          key: ${{ secrets.STAGING_SSH_KEY }}
+          port: ${{ secrets.STAGING_PORT }}
+          source: "go-mk-blog,docker-compose.yml,Dockerfile"
+          target: "/opt/go-mk-blog-staging/"
+
+      - name: Restart Service
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.STAGING_HOST }}
+          username: ${{ secrets.STAGING_USERNAME }}
+          key: ${{ secrets.STAGING_SSH_KEY }}
+          port: ${{ secrets.STAGING_PORT }}
+          script: |
+            # Navigate to the directory
+            cd /opt/go-mk-blog-staging
+            
+            # Make the binary executable just in case
+            chmod +x go-mk-blog
+            
+            # Rebuild and start the container
+            docker compose up -d --build

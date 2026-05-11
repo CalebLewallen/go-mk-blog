@@ -94,7 +94,7 @@ We've very quickly knocked down both the technical barriers and economic barrier
 
 This is one of my absolute favorite charts ever.
 
-![](https://170.187.153.50/content/images/size/w1000/2023/05/image-8.png)
+![](/static/images/product_adoption_curve.png)
 
 It's called the product adoption curve. It's been around forever and is used to describe the types of customers you're going to encounter as you reach market saturation.
 

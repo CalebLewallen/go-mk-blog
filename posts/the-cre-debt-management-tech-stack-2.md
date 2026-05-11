@@ -1,6 +1,6 @@
 ---
 Page Name: The CRE Debt Management Tech Stack
-Published: true
+Published: false
 Published Date: 2022-08-31
 Author: Caleb Lewallen
 RobotsAllowed: true

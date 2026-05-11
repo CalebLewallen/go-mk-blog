@@ -26,7 +26,15 @@ Fed Funds Futures (FFF) are quoted as a price, not a rate. The rate is derived f
 
 Contracts for Fed Funds Futures are quote monthly, and have an expiry on the last day of every single month. When you get quoted a series of these contracts, they'll look something like this:
 
-Quote Code Expiry Month Price ZQM3 06/01/2023 5.1200 ZQN3 07/01/2023 5.1750 ZQQ3 08/01/2023 5.2850 ZQU3 09/01/2023 5.2750 ZQV3 10/01/2023 5.2500 ZQX3 11/01/2023 5.1450 ZQZ3 12/01/2023 5.0550
+| Quote Code | Expiry Month | Price |
+|------------|--------------|-------|
+| ZQM3 | 06/01/2023 | 5.1200 |
+| ZQN3 | 07/01/2023 | 5.1750 |
+| ZQQ3 | 08/01/2023 | 5.2850 |
+| ZQU3 | 09/01/2023 | 5.2750 |
+| ZQV3 | 10/01/2023 | 5.2500 |
+| ZQX3 | 11/01/2023 | 5.1450 |
+| ZQZ3 | 12/01/2023 | 5.0550 |
 
 I know what you're thinking, "But isn't fed funds an overnight rate? How is the contract monthly?" I'm glad you asked.
 
@@ -46,7 +54,15 @@ Below is a table of futures data. You can get this data from the CME Group. This
 
 [CME Group - Fed Funds Futures Data](https://www.cmegroup.com/markets/interest-rates/stirs/30-day-federal-fund.quotes.html)
 
-priorSettle volume quoteCode expirationDate productName 94.67 0 ZQM4 6/1/2024 30 Day Federal Funds Futures 94.67 15 ZQN4 7/1/2024 30 Day Federal Funds Futures 94.7 978 ZQQ4 8/1/2024 30 Day Federal Funds Futures 94.76 616 ZQU4 9/1/2024 30 Day Federal Funds Futures 94.855 84 ZQV4 10/1/2024 30 Day Federal Funds Futures 94.925 15 ZQX4 11/1/2024 30 Day Federal Funds Futures 95.03 111 ZQZ4 12/1/2024 30 Day Federal Funds Futures
+| Prior Settle | Volume | Quote Code | Expiration Date | Product Name |
+|-------------|--------|------------|----------------|--------------|
+| 94.67 | 0 | ZQM4 | 6/1/2024 | 30 Day Federal Funds Futures |
+| 94.67 | 15 | ZQN4 | 7/1/2024 | 30 Day Federal Funds Futures |
+| 94.7 | 978 | ZQQ4 | 8/1/2024 | 30 Day Federal Funds Futures |
+| 94.76 | 616 | ZQU4 | 9/1/2024 | 30 Day Federal Funds Futures |
+| 94.855 | 84 | ZQV4 | 10/1/2024 | 30 Day Federal Funds Futures |
+| 94.925 | 15 | ZQX4 | 11/1/2024 | 30 Day Federal Funds Futures |
+| 95.03 | 111 | ZQZ4 | 12/1/2024 | 30 Day Federal Funds Futures |
 
 ### Step 2: Get FOMC Meeting Dates[](https://ratehike.caleblewallen.com/Calculation_Walkthrough#step-2-get-fomc-meeting-dates)
 
@@ -54,7 +70,12 @@ Policy Decisions are typically going to happen on predetermined meeting dates (o
 
 For the remainder of 2024, these are the meetings remaining. The 2025 meetings won't get announced until closer to the end of the year.
 
-FOMC Meeting Dates 2024-07-31 2024-09-18 2024-11-07 2024-12-18
+| FOMC Meeting Dates |
+|--------------------|
+| 2024-07-31 |
+| 2024-09-18 |
+| 2024-11-07 |
+| 2024-12-18 |
 
 You can get this data from the [FOMC's website](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm). Note that decisions are announced on the second day of the meeting, therefore you only need to collect the second date of each meeting.
 
