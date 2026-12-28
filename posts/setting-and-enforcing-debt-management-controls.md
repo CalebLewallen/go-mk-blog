@@ -8,7 +8,7 @@ RobotsAllowed: true
 
 ![Feature Image](/static/images/0-_jly5cncyqc8mwos.jpg)
 
-*This article is part of the Debt Policy Series. The first part of the series can be found* [*here*](__GHOST_URL__/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)*.*
+*This article is part of the Debt Policy Series. The first part of the series can be found* [*here*](/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)*.*
 
 If you’ve ever worked in a software company, especially one that gets anywhere close to the FinTech space, you’ll have at least heard the tales of someone who has been through a SOC II audit. For those that aren’t familiar, SOC II is basically a set of standards that, once passed, indicate to the outside world that you meet some minimum security requirements for storing and transmitting your customer’s data. If you feel like boring yourself to tears, you can read more about SOC II [here](https://www.imperva.com/learn/data-security/soc-2-compliance/).
 
@@ -47,18 +47,18 @@ The point of all of this isn’t to be a pain, it’s to provide the **accountab
 
 *This is Part 5 of the Debt Management Policy series.*
 
-**Next:** [Challenges You Will Face Implementing Debt Management Policies](__GHOST_URL__/challenges-you-will-face-implementing-debt-management-strategies/)
+**Next:** [Challenges You Will Face Implementing Debt Management Policies](/challenges-you-will-face-implementing-debt-management-strategies/)
 
 * * *
 
 The Debt Management Policy is a short series of articles that provide the resources and materials for building and establishing Debt Management Policies for your own CRE firm.
 
-1. [Why Your Middle-Market Real Estate Firm Needs a Debt Management Policy](__GHOST_URL__/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)
-2. [A Better Approach To Debt Management](__GHOST_URL__/a-better-approach-to-debt-management/)
-3. [Creating Portfolio Debt Standards](__GHOST_URL__/creating-portfolio-debt-standards/)
-4. [Debt Standard Checklists for Individual Loans](__GHOST_URL__/debt-standard-checklists-for-individual-loans/)
-5. [Setting and Enforcing Debt Management Policies](__GHOST_URL__/setting-and-enforcing-debt-management-controls/)
-6. [Challenges You Will Face Implementing Debt Management Policies](__GHOST_URL__/challenges-you-will-face-implementing-debt-management-strategies/)
+1. [Why Your Middle-Market Real Estate Firm Needs a Debt Management Policy](/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)
+2. [A Better Approach To Debt Management](/a-better-approach-to-debt-management/)
+3. [Creating Portfolio Debt Standards](/creating-portfolio-debt-standards/)
+4. [Debt Standard Checklists for Individual Loans](/debt-standard-checklists-for-individual-loans/)
+5. [Setting and Enforcing Debt Management Policies](/setting-and-enforcing-debt-management-controls/)
+6. [Challenges You Will Face Implementing Debt Management Policies](/challenges-you-will-face-implementing-debt-management-strategies/)
 
 * * *
 

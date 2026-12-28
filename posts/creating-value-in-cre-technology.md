@@ -8,7 +8,7 @@ RobotsAllowed: true
 
 ![Feature Image](/static/images/0-nzpnyqmz4cffhndc.jpg)
 
-Building software isn’t easy, neither in concept nor in execution. It’s difficult. In fact, developing software is often referred to as **Theory Building** ([Programming as Theory Building](__GHOST_URL__/content/files/dev/naur1985programming.pdf), Peter Naur, 1985). I’ll save you the trouble of reading the paper, the basic principle is that a software platform isn’t the source code, but rather the mental construct of the people that worked on it. The paper takes that concept to dive into why developer churn is a bad thing, but I really think it’s a unique take on how we as technologists have to think about solutions we’re trying to apply to the problems we observe.
+Building software isn’t easy, neither in concept nor in execution. It’s difficult. In fact, developing software is often referred to as **Theory Building** ([Programming as Theory Building](/content/files/dev/naur1985programming.pdf), Peter Naur, 1985). I’ll save you the trouble of reading the paper, the basic principle is that a software platform isn’t the source code, but rather the mental construct of the people that worked on it. The paper takes that concept to dive into why developer churn is a bad thing, but I really think it’s a unique take on how we as technologists have to think about solutions we’re trying to apply to the problems we observe.
 
 ### Software is a Theory
 

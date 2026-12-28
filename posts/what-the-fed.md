@@ -52,7 +52,7 @@ Makes sense if that's your priority. If that's the big issue, I can take you at 
 
 I won't go into grueling detail about how and why banks are failing, but if you do want to read more, because maybe you're the last person to read anything about it, you can check out a detailed description here.
 
-[FDIC Takeover: An SVB Primer](__GHOST_URL__/fdic-takeover-an-svb-primer/)
+[FDIC Takeover: An SVB Primer](/fdic-takeover-an-svb-primer/)
 
 In case you need a refresher, here's a quick recap of the banking sector stress.
 

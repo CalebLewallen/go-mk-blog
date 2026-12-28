@@ -8,11 +8,11 @@ RobotsAllowed: true
 
 ![Feature Image](/static/images/photo-1484480974693-6ca0a78fb36b)
 
-*This article is part of the Debt Policy Series. The first part of the series can be found* [*here*](__GHOST_URL__/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)*.*
+*This article is part of the Debt Policy Series. The first part of the series can be found* [*here*](/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)*.*
 
 So far we’ve established broad risk management policies for our entire portfolio. The top level policies are designed to help us defend against broad market risk — true debt management type risks. Unfortunately, I’m not here to tell you that debt management risk is an island that you can completely ignore asset management factors in your policy making.
 
-We have to establish a set of policies that tie our broad debt management risk to our low-level asset management risk. An example of this risk is [ignoring your firm’s disposition habits](__GHOST_URL__/how-bad-debt-disposition-habits-kill-real-estate-returns-2/) when making debt decisions. What we need then is a checklist of requirements that highlights those cross-sections of debt and asset risk.
+We have to establish a set of policies that tie our broad debt management risk to our low-level asset management risk. An example of this risk is [ignoring your firm’s disposition habits](/how-bad-debt-disposition-habits-kill-real-estate-returns-2/) when making debt decisions. What we need then is a checklist of requirements that highlights those cross-sections of debt and asset risk.
 
 ### Building a Checklist
 
@@ -63,18 +63,18 @@ You can access our [Loan Standards Checklist](https://docs.google.com/document/d
 
 *This is Part 4 of the Debt Management Policy series.*
 
-**Next:** [Setting and Enforcing Debt Management Policies](__GHOST_URL__/setting-and-enforcing-debt-management-controls/)
+**Next:** [Setting and Enforcing Debt Management Policies](/setting-and-enforcing-debt-management-controls/)
 
 * * *
 
 The Debt Management Policy is a short series of articles that provide the resources and materials for building and establishing Debt Management Policies for your own CRE firm.
 
-1. [Why Your Middle-Market Real Estate Firm Needs a Debt Management Policy](__GHOST_URL__/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)
-2. [A Better Approach To Debt Management](__GHOST_URL__/a-better-approach-to-debt-management/)
-3. [Creating Portfolio Debt Standards](__GHOST_URL__/creating-portfolio-debt-standards/)
-4. [Debt Standard Checklists for Individual Loans](__GHOST_URL__/debt-standard-checklists-for-individual-loans/)
-5. [Setting and Enforcing Debt Management Policies](__GHOST_URL__/setting-and-enforcing-debt-management-controls/)
-6. [Challenges You Will Face Implementing Debt Management Policies](__GHOST_URL__/challenges-you-will-face-implementing-debt-management-strategies/)
+1. [Why Your Middle-Market Real Estate Firm Needs a Debt Management Policy](/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)
+2. [A Better Approach To Debt Management](/a-better-approach-to-debt-management/)
+3. [Creating Portfolio Debt Standards](/creating-portfolio-debt-standards/)
+4. [Debt Standard Checklists for Individual Loans](/debt-standard-checklists-for-individual-loans/)
+5. [Setting and Enforcing Debt Management Policies](/setting-and-enforcing-debt-management-controls/)
+6. [Challenges You Will Face Implementing Debt Management Policies](/challenges-you-will-face-implementing-debt-management-strategies/)
 
 * * *
 
