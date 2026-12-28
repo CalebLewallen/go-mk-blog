@@ -146,4 +146,4 @@ As of late June 2024, markets project two rate cuts by the FOMC
 
 * * *
 
-If you liked this article, consider following me and [subscribing to email updates](__GHOST_URL__/ai-will-make-more-developers-not-less-the-economic-argument/#/portal/signup) whenever I post an article. You can also follow me on [Twitter](https://twitter.com/LewallenCaleb?ref=caleblewallen.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/caleb-lewallen-b8699365/?ref=caleblewallen.com).
+If you liked this article, consider following me and [subscribing to email updates](/ai-will-make-more-developers-not-less-the-economic-argument/#/portal/signup) whenever I post an article. You can also follow me on [Twitter](https://twitter.com/LewallenCaleb?ref=caleblewallen.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/caleb-lewallen-b8699365/?ref=caleblewallen.com).

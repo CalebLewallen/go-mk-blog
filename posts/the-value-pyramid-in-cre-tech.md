@@ -22,7 +22,7 @@ A couple of notes to start this off – this value creation theory is for B2B Sa
 
 This is what the pyramid looks like:
 
-![](__GHOST_URL__/content/images/2023/06/image.png)
+![](/content/images/2023/06/image.png)
 
 It's a very simple value creation theory, and should be flexible enough to apply to many different types of applications in our space.
 

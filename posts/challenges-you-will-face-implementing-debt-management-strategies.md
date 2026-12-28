@@ -8,7 +8,7 @@ RobotsAllowed: true
 
 ![Feature Image](/static/images/photo-1496449903678-68ddcb189a24)
 
-*This article is part of the Debt Policy Series. The first part of the series can be found* [*here*](__GHOST_URL__/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)*.*
+*This article is part of the Debt Policy Series. The first part of the series can be found* [*here*](/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)*.*
 
 Anytime a company does something new and exciting, there’s usually two types of people that speak into the implementation. There are the Visionaries — those that look for the new things that can transform their business vertical in revolutionary ways. There are also the Status Quo Incumbents — the people who don’t like change and are at most willing to implement evolutionary changes. They’re usually counterparts at the same organization, and they always get stuck on the same projects.
 
@@ -22,7 +22,7 @@ You’re going to need sign-off on this if you want to implement this across you
 
 If the data isn’t already available, then you’re going to have to make the data. The best stories are based around quantifiable results — it doesn’t need to be a doom and gloom answer in order for you to be heard. In fact, you probably want to avoid fearmongering if you want to be taken seriously. A good first step is just to analyze your past borrowing habits and see how much the debt cost you versus an optimal outcome.
 
-For example, if your firm has a habit of [borrowing for longer than they hold](__GHOST_URL__/how-bad-debt-disposition-habits-kill-real-estate-returns-2/), you can easily quantify how much profit was left on the table and make a case for policies in place to limit loan terms. If your firm is a fixed-only borrower, you can demonstrate [how floating rates almost always win in the long run](https://www.pensford.com/resources/fixed-vs-float-analysis), and suggest hedging strategies for skeptics. With rates on the rise and odds of a recession looming, you can suggest [implementing policies to help prepare for the next loosening cycle](__GHOST_URL__/how-to-plan-for-peak-rates-like-a-debt-management-pro/).
+For example, if your firm has a habit of [borrowing for longer than they hold](/how-bad-debt-disposition-habits-kill-real-estate-returns-2/), you can easily quantify how much profit was left on the table and make a case for policies in place to limit loan terms. If your firm is a fixed-only borrower, you can demonstrate [how floating rates almost always win in the long run](https://www.pensford.com/resources/fixed-vs-float-analysis), and suggest hedging strategies for skeptics. With rates on the rise and odds of a recession looming, you can suggest [implementing policies to help prepare for the next loosening cycle](/how-to-plan-for-peak-rates-like-a-debt-management-pro/).
 
 ### Better Late Than Never
 
@@ -40,12 +40,12 @@ If you’ve made it this far, I hoped you found at least part of this series hel
 
 The Debt Management Policy is a short series of articles that provide the resources and materials for building and establishing Debt Management Policies for your own CRE firm.
 
-1. [Why Your Middle-Market Real Estate Firm Needs a Debt Management Policy](__GHOST_URL__/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)
-2. [A Better Approach To Debt Management](__GHOST_URL__/a-better-approach-to-debt-management/)
-3. [Creating Portfolio Debt Standards](__GHOST_URL__/creating-portfolio-debt-standards/)
-4. [Debt Standard Checklists for Individual Loans](__GHOST_URL__/debt-standard-checklists-for-individual-loans/)
-5. [Setting and Enforcing Debt Management Policies](__GHOST_URL__/setting-and-enforcing-debt-management-controls/)
-6. [Challenges You Will Face Implementing Debt Management Policies](__GHOST_URL__/challenges-you-will-face-implementing-debt-management-strategies/)
+1. [Why Your Middle-Market Real Estate Firm Needs a Debt Management Policy](/why-your-middle-market-real-estate-fund-needs-a-debt-policy/)
+2. [A Better Approach To Debt Management](/a-better-approach-to-debt-management/)
+3. [Creating Portfolio Debt Standards](/creating-portfolio-debt-standards/)
+4. [Debt Standard Checklists for Individual Loans](/debt-standard-checklists-for-individual-loans/)
+5. [Setting and Enforcing Debt Management Policies](/setting-and-enforcing-debt-management-controls/)
+6. [Challenges You Will Face Implementing Debt Management Policies](/challenges-you-will-face-implementing-debt-management-strategies/)
 
 * * *
 

@@ -53,7 +53,7 @@ Given how abstract this capability is, there’s virtually an infinite number of
 
 ### Summary
 
-There’s a need to create debt management best practices for CRE. Without standard practices, it’s impossible to [set policies](https://medium.com/all-about-debt-management/why-your-middle-market-real-estate-fund-needs-a-debt-policy-83913c6970a0), [implement any sort of controls](__GHOST_URL__/setting-and-enforcing-debt-management-controls/), or even understand how [certain habits are costing you money](https://medium.com/all-about-debt-management/how-bad-debt-disposition-habits-kill-real-estate-returns-356a1fd68dba).
+There’s a need to create debt management best practices for CRE. Without standard practices, it’s impossible to [set policies](https://medium.com/all-about-debt-management/why-your-middle-market-real-estate-fund-needs-a-debt-policy-83913c6970a0), [implement any sort of controls](/setting-and-enforcing-debt-management-controls/), or even understand how [certain habits are costing you money](https://medium.com/all-about-debt-management/how-bad-debt-disposition-habits-kill-real-estate-returns-356a1fd68dba).
 
 I’m interested in hearing from you. Are there any capabilities you think should be included here that aren’t?
 

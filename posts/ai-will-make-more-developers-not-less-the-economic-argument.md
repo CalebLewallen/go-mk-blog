@@ -8,7 +8,7 @@ RobotsAllowed: true
 
 ![Feature Image](/static/images/photo-1522252234503-e356532cafd5)
 
-I think the growing consensus among the tech world right now is that AI is going to eventually take over most white collar jobs. I've written before about how [AI is going to take over (half) your job](__GHOST_URL__/ai-will-take-your-job-and-its-totally-fine/), but I'm starting to think I was wrong, at least when it comes to software developers. To be clear, I don't think I'm wrong about it taking over half your job, but I think I was wrong about the impact it's going to have on developers.
+I think the growing consensus among the tech world right now is that AI is going to eventually take over most white collar jobs. I've written before about how [AI is going to take over (half) your job](/ai-will-take-your-job-and-its-totally-fine/), but I'm starting to think I was wrong, at least when it comes to software developers. To be clear, I don't think I'm wrong about it taking over half your job, but I think I was wrong about the impact it's going to have on developers.
 
 Since ChatGPT came out, and we've gotten a taste of what a well-trained, commercial LLM product can do, I've kind of viewed this as a net-neutral impact on the developer community. After all, I haven't heard from a single company yet that they're short of things to go on their roadmap – they're just going to accelerate their plans.
 

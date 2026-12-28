@@ -1,5 +1,19 @@
 # Caleb Lewallen Personal Blog
 
+The site in [`site/`](site/) is a statically prerendered SvelteKit blog. Write posts as markdown, pick a topic lens (`/`, `/product`, `/making`, `/theology`), and publish the `site/build` folder.
+
+```bash
+cd site
+npm install
+npm run dev
+```
+
+`npm run build` writes the static site to `site/build`. GitHub Actions uploads that folder as the `static-site` artifact on pushes to `main`. To host it yourself, point nginx at the build using [`site/deploy/nginx.conf`](site/deploy/nginx.conf).
+
+The original Go server is still in this repo as the content source. [`site/scripts/migrate-posts.mjs`](site/scripts/migrate-posts.mjs) copies `posts/` into `site/src/content/posts` with the new frontmatter.
+
+## Go blog (legacy)
+
 A lightweight, fast, and simple personal blog built with Go. This project was created to explore Go's `embed` package and build a dependency-free blog engine that serves Markdown files directly from the binary.
 
 ## Features

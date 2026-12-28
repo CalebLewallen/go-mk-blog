@@ -24,7 +24,7 @@ If you haven't heard of the term "Tech Debt" before, it's a common way to descri
 
 For example, let's say you're building a new product feature to wow a new prospective client that could open the door to a new market segment for your product. The potential customer asks you to show them this feature in just a couple weeks time. Not wanting to miss the opportunity, you ask your developers to get it out the door faster than what it would normally take to build. They of course agree to do their best to hit the deadline, but in the process they take shortcuts. Maybe they hard coded some variables, or wrote really fast, ugly code that doesn't make sense to anyone who has to read it later. The point is, is it wasn't really done the "right" way.
 
-![](https://170.187.153.50/content/images/size/w1000/2023/03/image.png)
+![](/static/images/image.png)
 
 The reason we describe this phenomenon as "debt" is because it functions exactly in that way. You've borrowed from the future in order to get something done today. At some point, that debt is going to have to be paid. A library upgrade makes a breaking change to your implementation, or some other new feature that builds on the one you made in haste requires some refactoring of the first to make the second.
 
@@ -58,7 +58,7 @@ Your target market isn't aspirational, it comes from extensive research and test
 
 This is a big one. You can't be all things to all people. You have to make hard choices about what your core competencies are and who you're going to create value for. Avoiding the hard choices inevitably ends with a team trying to support conflicting demands. You have to choose.
 
-![](https://170.187.153.50/content/images/2023/03/image-1.png)
+![](/static/images/image-1.png)
 
 This often stems from the idea that adding more and more features, you will automatically create more value out of thin air. Instead, you have to make decisions about what value you can create and *then* decide whether you can create features off of that.
 

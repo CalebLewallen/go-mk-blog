@@ -14,7 +14,7 @@ Of course, ChatGPT is just the tip of the iceberg. The GPT API allows external p
 
 This has led a lot of people, [tech workers especially](https://archive.ph/zSiyJ), to panic that their jobs are basically dead. It's only a matter of time before this replaces them and leaves them jobless. I'll be honest, if your contribution to the team is setting the corner-radius or changing font sizes, you're probably right (but you were probably at risk anyways). But there's a host of reasons NOT to panic, and a lot of barriers that I don't think AI will ever be able to knock down.
 
-Just like the tractor gave us superhuman abilities to grow food, and [power tools](__GHOST_URL__/ai-is-a-power-tool-not-a-robot/) gave us superhuman abilities to build, so will AI give us superhuman abilities to create.
+Just like the tractor gave us superhuman abilities to grow food, and [power tools](/ai-is-a-power-tool-not-a-robot/) gave us superhuman abilities to build, so will AI give us superhuman abilities to create.
 
 > The real AI revolution won't be replacing humans, it will be creating superhumans.
 
@@ -128,4 +128,4 @@ We're going to be okay. Humans always find ways to adapt. This time will be no d
 
 * * *
 
-If you liked this article, consider following me and [subscribing to email updates](__GHOST_URL__/the-fundamentals-of-cre-debt-management/#/portal/signup) whenever I post an article. You can also follow me on [Twitter](https://twitter.com/LewallenCaleb?ref=caleblewallen.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/caleb-lewallen-b8699365/?ref=caleblewallen.com).
+If you liked this article, consider following me and [subscribing to email updates](/the-fundamentals-of-cre-debt-management/#/portal/signup) whenever I post an article. You can also follow me on [Twitter](https://twitter.com/LewallenCaleb?ref=caleblewallen.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/caleb-lewallen-b8699365/?ref=caleblewallen.com).

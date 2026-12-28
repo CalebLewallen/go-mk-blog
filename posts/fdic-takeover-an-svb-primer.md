@@ -110,7 +110,7 @@ SVB did actually have some hedges in place at the end of 2021, about $10.7B wort
 
 Here's a summary of SVB's hedge positions for FY 2021 and FY 2022. You can see that most of their hedges had been unwound over the course of the year
 
-![](https://170.187.153.50/content/images/size/w1000/2023/03/image-2.png)
+![](/static/images/image-2.png)
 
 *This is pure speculation on my part*, but I think this is one of the most concrete signs that SVB knew things were bad way back in 2022. They had a LOT of fixed-payer swaps in a steeply rising interest rate environment, they would have been worth a lot in SVB's favor. I'm sure they made a killing unwinding those positions. If you needed a way to raise some cash without selling any assets, this would have been a good way to do it.
 
@@ -124,7 +124,7 @@ To be clear, it wasn't the bad hedging, it wasn't the losses from their treasury
 
 First things first – nobody actually pays attention to what's going on at their bank. This includes the VC's and founders that used SVB for their banking. That is, until on February 23rd, Byrne Hobart's newsletter, The Diff, called out SVB for their less than stellar risk management situation.
 
-![](https://170.187.153.50/content/images/size/w1000/2023/03/image-3.png)
+![](/static/images/image-3.png)
 
 Every VC on the planet reads Byrne Hobart. Every VC on the planet is also in the business of evaluating the viability of businesses, so after reading this they do what VC's do, and they started looking into this situation themselves. It wouldn't be too much longer until the next earnings call, so they started pay attention.
 
