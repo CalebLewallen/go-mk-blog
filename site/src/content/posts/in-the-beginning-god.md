@@ -7,11 +7,9 @@ topics: [theology]
 robots: true
 summary: "We all know the Christmas story, it's a story that begins not in Bethlehem, but at the very begining of Creation."
 ---
-# In The Beginning, God.
-
 We all know the Christmas story, it's a story that begins not in Bethlehem, but at the very begining of Creation.
 
-In the beginning God created the heavens and the earth. In the beginning was the Word, and the Word was with God, and the Word was God. 2 He was in the beginning with God. 3 All things were made through him, and without him was not any thing made that was made.
+In the beginning God created the heavens and the earth. In the beginning was the Word, and the Word was with God, and the Word was God. He was in the beginning with God. All things were made through him, and without him was not any thing made that was made.
 *Genesis 1:1; John 1:1-3*
 
 So God created man in his own image, in the image of God he created him; male and female he created them. And God saw everything that he had made, and behold, it was very good.
