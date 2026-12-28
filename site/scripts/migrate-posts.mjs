@@ -257,6 +257,10 @@ for (const post of parsed) {
 	const date = data['Published Date'] || '';
 	const robots = data.RobotsAllowed === 'false' ? false : true;
 	const title = data['Page Name'] || slug;
+	const topics = (data.Topics || 'product')
+		.split(',')
+		.map((topic) => topic.trim())
+		.filter((topic) => topic === 'product' || topic === 'making' || topic === 'theology');
 	const summary = summaryFrom(nextBody);
 	nextBody = escapeBraces(nextBody);
 
@@ -266,7 +270,7 @@ for (const post of parsed) {
 		`published: ${isPublished}`,
 		`date: ${yamlString(date)}`,
 		`author: ${yamlString(author)}`,
-		'topics: [product]',
+		`topics: [${topics.join(', ')}]`,
 		`robots: ${robots}`,
 		`summary: ${yamlString(summary)}`,
 		'---',
