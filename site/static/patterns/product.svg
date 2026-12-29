@@ -1,12 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
-  <g fill="none" stroke="#143842" stroke-width="1" opacity="0.4">
-    <path d="M0 40 H240 M0 120 H240 M0 200 H240" />
-    <path d="M40 0 V240 M120 0 V240 M200 0 V240" />
+  <title>Product hero pattern: desktop monitor, code brackets, presenter at a whiteboard, terminal prompt, laptop with code, and curly braces.</title>
+  <!-- Icon paths from Font Awesome Free 6.7.2 (CC BY 4.0, https://fontawesome.com/license/free): desktop, code, person-chalkboard, terminal, laptop-code. Material Design Icons (Apache 2.0, https://github.com/Templarian/MaterialDesign/blob/master/LICENSE): code-braces. Arrangement and sizing adapted for a seamless repeating tile. -->
+  <defs>
+    <g id="p-desktop" transform="scale(0.0017361) translate(-288.000,-256.000)"><path d="M64 0C28.7 0 0 28.7 0 64L0 352c0 35.3 28.7 64 64 64l176 0-10.7 32L160 448c-17.7 0-32 14.3-32 32s14.3 32 32 32l256 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-69.3 0L336 416l176 0c35.3 0 64-28.7 64-64l0-288c0-35.3-28.7-64-64-64L64 0zM512 64l0 224L64 288 64 64l448 0z"/></g>
+    <g id="p-code" transform="scale(0.0015624) translate(-319.950,-255.374)"><path d="M392.8 1.2c-17-4.9-34.7 5-39.6 22l-128 448c-4.9 17 5 34.7 22 39.6s34.7-5 39.6-22l128-448c4.9-17-5-34.7-22-39.6zm80.6 120.1c-12.5 12.5-12.5 32.8 0 45.3L562.7 256l-89.4 89.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l112-112c12.5-12.5 12.5-32.8 0-45.3l-112-112c-12.5-12.5-32.8-12.5-45.3 0zm-306.7 0c-12.5-12.5-32.8-12.5-45.3 0l-112 112c-12.5 12.5-12.5 32.8 0 45.3l112 112c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256l89.4-89.4c12.5-12.5 12.5-32.8 0-45.3z"/></g>
+    <g id="p-presenter" transform="scale(0.0016448) translate(-336.013,-256.000)"><path d="M192 96a48 48 0 1 0 0-96 48 48 0 1 0 0 96zm-8 384l0-128 16 0 0 128c0 17.7 14.3 32 32 32s32-14.3 32-32l0-288 56 0 64 0 16 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-16 0 0-64 192 0 0 192-192 0 0-32-64 0 0 48c0 26.5 21.5 48 48 48l224 0c26.5 0 48-21.5 48-48l0-224c0-26.5-21.5-48-48-48L368 0c-26.5 0-48 21.5-48 48l0 80-76.9 0-65.9 0c-33.7 0-64.9 17.7-82.3 46.6l-58.3 97c-9.1 15.1-4.2 34.8 10.9 43.9s34.8 4.2 43.9-10.9L120 256.9 120 480c0 17.7 14.3 32 32 32s32-14.3 32-32z"/></g>
+    <g id="p-terminal" transform="scale(0.0017362) translate(-288.012,-257.960)"><path d="M9.4 86.6c-12.5-12.5-12.5-32.7 0-45.2s32.8-12.5 45.3 0l192 192c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L178.7 256zM256 416h288c17.7 0 32 14.3 32 32s-14.3 32-32 32H256c-17.7 0-32-14.3-32-32s14.3-32 32-32"/></g>
+    <g id="p-laptop-code" transform="scale(0.0015625) translate(-320.000,-256.000)"><path d="M64 96c0-35.3 28.7-64 64-64l384 0c35.3 0 64 28.7 64 64l0 256-64 0 0-256L128 96l0 256-64 0L64 96zM0 403.2C0 392.6 8.6 384 19.2 384l601.6 0c10.6 0 19.2 8.6 19.2 19.2c0 42.4-34.4 76.8-76.8 76.8L76.8 480C34.4 480 0 445.6 0 403.2zM281 209l-31 31 31 31c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-48-48c-9.4-9.4-9.4-24.6 0-33.9l48-48c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9zM393 175l48 48c9.4 9.4 9.4 24.6 0 33.9l-48 48c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l31-31-31-31c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0z"/></g>
+    <g id="p-braces" transform="scale(0.0555556) translate(-12.000,-12.000)"><path d="M8,3A2,2 0 0,0 6,5V9A2,2 0 0,1 4,11H3V13H4A2,2 0 0,1 6,15V19A2,2 0 0,0 8,21H10V19H8V14A2,2 0 0,0 6,12A2,2 0 0,0 8,10V5H10V3M16,3A2,2 0 0,1 18,5V9A2,2 0 0,0 20,11H21V13H20A2,2 0 0,0 18,15V19A2,2 0 0,1 16,21H14V19H16V14A2,2 0 0,1 18,12A2,2 0 0,1 16,10V5H14V3H16Z"/></g>
+  </defs>
+  <g fill="#143842" opacity="0.36">
+    <use href="#p-desktop" transform="translate(38,36) scale(54)" />
+    <use href="#p-presenter" transform="translate(202,36) scale(58)" />
+    <use href="#p-laptop-code" transform="translate(120,204) scale(56)" />
   </g>
-  <g fill="#1f6f78">
-    <circle cx="40" cy="40" r="2.4" />
-    <circle cx="120" cy="120" r="2.4" />
-    <circle cx="200" cy="200" r="2.4" />
-    <circle cx="200" cy="40" r="2.4" />
+  <g fill="#1f6f78" opacity="0.44">
+    <use href="#p-code" transform="translate(120,96) scale(50)" />
+    <use href="#p-terminal" transform="translate(38,154) scale(48)" />
+    <use href="#p-braces" transform="translate(202,154) scale(43)" />
   </g>
 </svg>

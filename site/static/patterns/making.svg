@@ -1,13 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
-  <g fill="none" stroke="#3c2a1c" stroke-width="1" opacity="0.4">
-    <path d="M-20 40 L260 140" />
-    <path d="M-20 120 L260 220" />
-    <path d="M-20 -20 L180 260" />
-    <path d="M80 -20 L280 260" />
+  <title>Maker hero pattern: 3D printer, cordless drill, screwdriver, hammer, wrench, and soldering iron.</title>
+  <!-- Icon paths from Material Design Icons (Apache 2.0, https://github.com/Templarian/MaterialDesign/blob/master/LICENSE): screwdriver, hammer, wrench. MingCute (Apache 2.0, https://www.mingcute.com): drill-fill. Original 3D printer and soldering iron silhouettes drawn for this pattern. Sizing and rotation adapted for a seamless repeating tile. -->
+  <defs>
+    <g id="m-printer3d" transform="scale(0.0175439) translate(-32.000,-32.000)"><path d="M6.5,7L11,7L11,55.5L6.5,55.5Z"/><path d="M53,7L57.5,7L57.5,55.5L53,55.5Z"/><path d="M4.5,7L59.5,7L59.5,12L4.5,12Z"/><path d="M3.5,53L60.5,53L60.5,57L3.5,57Z"/><path d="M24.5,11L39.5,11L39.5,18.5L24.5,18.5Z"/><path d="M27.5,18.5L36.5,18.5L33.2,22.6L30.8,22.6Z"/><path d="M32,28L40.8,33.1L40.8,42.3L32,47.4L23.2,42.3L23.2,33.1Z"/><path d="M13,46.2L51,46.2L51,49.4L13,49.4Z"/></g>
+    <g id="m-drill" transform="scale(0.0499963) translate(-12.001,-12.000)"><path d="M15 5h2c.46.026.865.305.974.771L18 6v1h3a1 1 0 0 1 .44.102c.967.473.599 1.838-.44 1.898h-3v1l-.026.229c-.109.466-.514.745-.974.771h-2c-.068.587-.385.965-1 1h-2c.024.222.058.407.194.593c.135.183.33.26.492.411c.273.257.381.659.272 1.017a1.01 1.01 0 0 1-.596.644c-.787.305-1.59-.536-1.948-1.143c-.282-.48-.377-.975-.414-1.522h-.12l-.58 4.527a1 1 0 0 0 .03.402c.256.895 1.768 1.088 1.666 2.165a1 1 0 0 1-.144.43c-.187.305-.503.458-.852.476H6.266c-.866-.027-1.67-.358-2.249-1.015s-.809-1.495-.728-2.357l.605-4.842C2.716 11.271 2.043 10.288 2 9V7c.031-.933.418-1.796 1.167-2.375C3.702 4.212 4.33 4.022 5 4h9c.615.035.932.413 1 1m0 2v2h1V7Z"/></g>
+    <g id="m-screwdriver" transform="scale(0.0495786) translate(-12.058,-11.915)"><path d="M18,1.83C17.5,1.83 17,2 16.59,2.41C13.72,5.28 8,11 8,11L9.5,12.5L6,16H4L2,20L4,22L8,20V18L11.5,14.5L13,16C13,16 18.72,10.28 21.59,7.41C22.21,6.5 22.37,5.37 21.59,4.59L19.41,2.41C19,2 18.5,1.83 18,1.83M18,4L20,6L13,13L11,11L18,4Z"/></g>
+    <g id="m-hammer" transform="scale(0.0500000) translate(-12.000,-12.379)"><path d="M2 19.63L13.43 8.2L12.72 7.5L14.14 6.07L12 3.89C13.2 2.7 15.09 2.7 16.27 3.89L19.87 7.5L18.45 8.91H21.29L22 9.62L18.45 13.21L17.74 12.5V9.62L16.27 11.04L15.56 10.33L4.13 21.76L2 19.63Z"/></g>
+    <g id="m-wrench" transform="scale(0.0453893) translate(-11.972,-12.050)"><path d="M22.7,19L13.6,9.9C14.5,7.6 14,4.9 12.1,3C10.1,1 7.1,0.6 4.7,1.7L9,6L6,9L1.6,4.7C0.4,7.1 0.9,10.1 2.9,12.1C4.8,14 7.5,14.5 9.8,13.6L18.9,22.7C19.3,23.1 19.9,23.1 20.3,22.7L22.6,20.4C23.1,20 23.1,19.3 22.7,19Z"/></g>
+    <g id="m-solder" transform="scale(0.0187617) translate(-32.000,-32.150)"><path d="M32,5.5L36.6,5.5L38.8,7.7L39.6,26.8L42,28.6L42,32L36,32L36,43.5L33.4,57.6L32,58.8L30.6,57.6L28,43.5L28,32L22,32L22,28.6L24.4,26.8L25.2,7.7L27.4,5.5Z"/></g>
+  </defs>
+  <g fill="#3c2a1c" opacity="0.36">
+    <use href="#m-printer3d" transform="translate(38,36) scale(56)" />
+    <use href="#m-screwdriver" transform="translate(202,36) rotate(10) scale(54)" />
+    <use href="#m-wrench" transform="translate(120,204) rotate(-16) scale(54)" />
   </g>
-  <g fill="#b85a24">
-    <circle cx="60" cy="70" r="2.6" />
-    <circle cx="150" cy="110" r="2.6" />
-    <circle cx="100" cy="180" r="2.6" />
+  <g fill="#b85a24" opacity="0.46">
+    <use href="#m-drill" transform="translate(120,96) rotate(-6) scale(52)" />
+    <use href="#m-hammer" transform="translate(38,154) rotate(16) scale(54)" />
+    <use href="#m-solder" transform="translate(202,154) rotate(32) scale(58)" />
   </g>
 </svg>
